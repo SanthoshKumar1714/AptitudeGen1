@@ -1,0 +1,110 @@
+{
+  "total_tests": 17,
+  "passed_tests": 17,
+  "failed_tests": 0,
+  "success_rate": 100.0,
+  "test_details": [
+    {
+      "test": "GET /api/topics",
+      "success": true,
+      "details": "Retrieved 24 topics",
+      "timestamp": "2025-10-28T15:46:09.015629"
+    },
+    {
+      "test": "Topics structure validation",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-10-28T15:46:09.015640"
+    },
+    {
+      "test": "GET /api/topics/number-systems/lessons",
+      "success": true,
+      "details": "Retrieved 1 lessons",
+      "timestamp": "2025-10-28T15:46:09.065717"
+    },
+    {
+      "test": "Lessons structure validation for number-systems",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-10-28T15:46:09.065729"
+    },
+    {
+      "test": "GET /api/topics/percentage/lessons",
+      "success": true,
+      "details": "Retrieved 1 lessons",
+      "timestamp": "2025-10-28T15:46:09.113784"
+    },
+    {
+      "test": "Lessons structure validation for percentage",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-10-28T15:46:09.113794"
+    },
+    {
+      "test": "GET /api/topics/number-systems/challenges",
+      "success": true,
+      "details": "Retrieved 2 challenges",
+      "timestamp": "2025-10-28T15:46:09.123835"
+    },
+    {
+      "test": "Challenges structure validation for number-systems",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-10-28T15:46:09.123847"
+    },
+    {
+      "test": "GET /api/topics/percentage/challenges",
+      "success": true,
+      "details": "Retrieved 2 challenges",
+      "timestamp": "2025-10-28T15:46:09.133226"
+    },
+    {
+      "test": "Challenges structure validation for percentage",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-10-28T15:46:09.133235"
+    },
+    {
+      "test": "GET /api/auth/me (unauthenticated)",
+      "success": true,
+      "details": "Correctly returns 401",
+      "timestamp": "2025-10-28T15:46:09.180331"
+    },
+    {
+      "test": "GET /api/progress (unauthenticated)",
+      "success": true,
+      "details": "Correctly returns 401",
+      "timestamp": "2025-10-28T15:46:09.186722"
+    },
+    {
+      "test": "POST /api/progress/update (unauthenticated)",
+      "success": true,
+      "details": "Correctly returns 401",
+      "timestamp": "2025-10-28T15:46:09.233607"
+    },
+    {
+      "test": "POST /api/quiz/submit (unauthenticated)",
+      "success": true,
+      "details": "Correctly returns 401",
+      "timestamp": "2025-10-28T15:46:09.240041"
+    },
+    {
+      "test": "GET lessons for non-existent topic",
+      "success": true,
+      "details": "Returns empty list",
+      "timestamp": "2025-10-28T15:46:09.288478"
+    },
+    {
+      "test": "GET non-existent endpoint",
+      "success": true,
+      "details": "Correctly returns 404",
+      "timestamp": "2025-10-28T15:46:09.294450"
+    },
+    {
+      "test": "CORS configuration",
+      "success": true,
+      "details": "CORS headers present or OPTIONS handled",
+      "timestamp": "2025-10-28T15:46:09.300601"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+# This file ensures the images directory is tracked by git
+# Add actual images to this directory when available
+
+## Recommended Images:
+
+### Logo
+- foot-heal-logo.png (300x300px)
+- foot-heal-logo.svg (vector version)
+
+### Hero Section
+- hero-spa-room.jpg (1920x1080px)
+- hero-spa-room-mobile.jpg (800x600px)
+
+### Services
+- head-massage.jpg (800x600px)
+- foot-reflexology.jpg (800x600px)
+- complete-therapy.jpg (800x600px)
+
+### About/Location
+- foot-heal-exterior.jpg (1200x800px)
+- foot-heal-interior.jpg (1200x800px)
+- therapist-team.jpg (1200x800px)
+
+### Social Media
+- social-share-image.jpg (1200x630px)
+
+### Icons
+- foot-icon.svg
+- leaf-icon.svg
+- massage-icon.svg
+- location-icon.svg
+- phone-icon.svg
+- email-icon.svg
+- whatsapp-icon.svg
+
+### Favicon
+- favicon.ico (16x16px, 32x32px, 48x48px)
+- favicon.svg (vector version)
+
+## Image Optimization Tips:
+- Use WebP format for better compression
+- Compress images without losing quality
+- Use descriptive filenames
+- Include alt text in HTML
+- Use appropriate dimensions for different devices
